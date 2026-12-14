@@ -1,9 +1,7 @@
 import { test, expect } from '@playwright/test';
 
-const TODOMVC_URL = 'https://demo.playwright.dev/todomvc';
-
 test.beforeEach(async ({ page }) => {
-  await page.goto(TODOMVC_URL);
+  await page.goto('/');
 });
 
 test('adds a new todo', async ({ page }) => {
