@@ -9,7 +9,7 @@ test('adds a new todo', async ({ page }) => {
   await input.fill('Buy milk');
   await input.press('Enter');
 
-  await expect(page.getByTestId('todo-title')).toHaveText('Buy milk');
+  await expect(page.getByTestId('todo-title')).toHaveText('Buy bread');
 });
 
 test('marks a todo as completed', async ({ page }) => {
