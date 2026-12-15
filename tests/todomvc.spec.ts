@@ -5,7 +5,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test('shows the "todos" heading', async ({ page }) => {
-  await expect(page.getByRole('heading', { name: 'todos' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'todos', exact: true })).toBeVisible();
 });
 
 test('adds a new todo', async ({ page }) => {
