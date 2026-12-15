@@ -4,6 +4,10 @@ test.beforeEach(async ({ page }) => {
   await page.goto('');
 });
 
+test('shows the "todos" heading', async ({ page }) => {
+  await expect(page.getByRole('heading', { name: 'todos' })).toBeVisible();
+});
+
 test('adds a new todo', async ({ page }) => {
   const input = page.getByPlaceholder('What needs to be done?');
   await input.fill('Buy milk');
